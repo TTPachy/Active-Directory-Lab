@@ -5,4 +5,10 @@ This project demonstrates the design and implementation of a Security Operations
 The goal of this project is to simulate the responsibilities of a junior Security Operations Center analyst by collecting security events, analyzing activity, identifying suspicious behavior, and documenting incident response procedures.
 
 
-  |Header|
+  |Components|Details|
+  |----------|-------|
+  |Operating System| Windows/Linux VMs|
+  |Security Monitoring| Siem Platform|
+  |Log Sources| Endpoint and Network Logs
+  |Virtualization| Oracle Virtualbox|
+  |Purpose| Security Monitoring and Incident Response Training|
