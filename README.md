@@ -81,4 +81,4 @@ This project demonstrates hands-on experience with:
 # Author
 Phoenix Odle
 
-Cybersecurity Portfolio Project
+IT Portfolio Project
