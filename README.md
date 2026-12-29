@@ -4,7 +4,8 @@ This project demonstrates the design and implementation of a Security Operations
 
 The goal of this project is to simulate the responsibilities of a junior Security Operations Center analyst by collecting security events, analyzing activity, identifying suspicious behavior, and documenting incident response procedures.
 
-
+## Lab Environment
+# Infrastructure 
   |Components|Details|
   |----------|-------|
   |Operating System| Windows/Linux VMs|
