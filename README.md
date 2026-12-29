@@ -13,3 +13,30 @@ The goal of this project is to simulate the responsibilities of a junior Securit
   |Log Sources| Endpoint and Network Logs
   |Virtualization| Oracle Virtualbox|
   |Purpose| Security Monitoring and Incident Response Training|
+## Soc Architecture
+         Network Environment
+
+               |
+               |
+      +----------------+
+      | Security Logs  |
+      |                |
+      | Endpoints      |
+      | Servers        |
+      | Network Devices|
+      +----------------+
+               |
+               |
+      +----------------+
+      |      SIEM      |
+      | Log Collection |
+      | Detection Rules|
+      | Alerting       |
+      +----------------+
+               |
+               |
+      +----------------+
+      | SOC Analyst    |
+      | Investigation  |
+      | Documentation |
+      +----------------+
